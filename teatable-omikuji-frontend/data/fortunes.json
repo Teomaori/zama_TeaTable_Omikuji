@@ -1,0 +1,914 @@
+{
+  "teaTypes": [
+    { "id": 1, "name": "Green Tea", "nameCN": "绿茶", "description": "Fresh & Delicate" },
+    { "id": 2, "name": "White Tea", "nameCN": "白茶", "description": "Light & Subtle" },
+    { "id": 3, "name": "Yellow Tea", "nameCN": "黄茶", "description": "Mellow & Sweet" },
+    { "id": 4, "name": "Oolong Tea", "nameCN": "乌龙茶", "description": "Complex & Aromatic" },
+    { "id": 5, "name": "Black Tea", "nameCN": "红茶", "description": "Bold & Rich" },
+    { "id": 6, "name": "Dark Tea", "nameCN": "黑茶", "description": "Aged & Earthy" }
+  ],
+  "fortunes": [
+    {
+      "id": 0,
+      "teaTypes": [1, 2],
+      "title": "The Tranquil Flow",
+      "waterTemp": "80°C - 85°C",
+      "rhythm": "Pour gently, pause 3 seconds between infusions",
+      "atmosphere": "Invite silence, let the tea speak",
+      "blessing": "Clarity emerges from stillness"
+    },
+    {
+      "id": 1,
+      "teaTypes": [1, 3],
+      "title": "Morning Dew",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Quick first pour, extend gradually",
+      "atmosphere": "Open windows, welcome the day",
+      "blessing": "Fresh beginnings await you"
+    },
+    {
+      "id": 2,
+      "teaTypes": [2],
+      "title": "Whispered Secrets",
+      "waterTemp": "70°C - 75°C",
+      "rhythm": "Slow and patient, honor the leaves",
+      "atmosphere": "Dim the lights, lower your voice",
+      "blessing": "Listen closely, truth reveals itself"
+    },
+    {
+      "id": 3,
+      "teaTypes": [4, 5],
+      "title": "The Dancing Leaves",
+      "waterTemp": "95°C - 100°C",
+      "rhythm": "Vigorous pour, swift infusions",
+      "atmosphere": "Share laughter, embrace energy",
+      "blessing": "Joy multiplies when shared"
+    },
+    {
+      "id": 4,
+      "teaTypes": [5, 6],
+      "title": "Autumn's Embrace",
+      "waterTemp": "100°C",
+      "rhythm": "Steady and warm, no hurry",
+      "atmosphere": "Gather close, tell old stories",
+      "blessing": "Wisdom deepens with time"
+    },
+    {
+      "id": 5,
+      "teaTypes": [1],
+      "title": "Spring Awakening",
+      "waterTemp": "80°C",
+      "rhythm": "Three quick infusions, then rest",
+      "atmosphere": "Sit in sunlight, feel renewal",
+      "blessing": "Growth comes in its own season"
+    },
+    {
+      "id": 6,
+      "teaTypes": [2, 3],
+      "title": "Gentle Rain",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Pour like falling rain, soft and steady",
+      "atmosphere": "Play soft music, drift with thoughts",
+      "blessing": "Nourishment arrives quietly"
+    },
+    {
+      "id": 7,
+      "teaTypes": [4],
+      "title": "Mountain Mist",
+      "waterTemp": "90°C - 95°C",
+      "rhythm": "Alternate hot and cool water",
+      "atmosphere": "Imagine peaks shrouded in cloud",
+      "blessing": "Mystery enhances beauty"
+    },
+    {
+      "id": 8,
+      "teaTypes": [5],
+      "title": "Sunset Glow",
+      "waterTemp": "100°C",
+      "rhythm": "Long first steep, then shorter",
+      "atmosphere": "Watch the light fade, savor the moment",
+      "blessing": "Endings are also beginnings"
+    },
+    {
+      "id": 9,
+      "teaTypes": [6],
+      "title": "Ancient Path",
+      "waterTemp": "100°C",
+      "rhythm": "Patient and prolonged, awaken the depth",
+      "atmosphere": "Light incense, honor tradition",
+      "blessing": "The old ways still guide us"
+    },
+    {
+      "id": 10,
+      "teaTypes": [1, 2],
+      "title": "Butterfly's Grace",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Light touch, flutter between pours",
+      "atmosphere": "Open your heart to transformation",
+      "blessing": "Change brings unexpected beauty"
+    },
+    {
+      "id": 11,
+      "teaTypes": [3, 4],
+      "title": "Harvest Moon",
+      "waterTemp": "85°C - 90°C",
+      "rhythm": "Full and generous, celebrate abundance",
+      "atmosphere": "Give thanks, share with others",
+      "blessing": "Your efforts bear sweet fruit"
+    },
+    {
+      "id": 12,
+      "teaTypes": [1],
+      "title": "Bamboo Breeze",
+      "waterTemp": "80°C - 85°C",
+      "rhythm": "Sway with flexibility, adapt your timing",
+      "atmosphere": "Be like bamboo: strong yet yielding",
+      "blessing": "Resilience lies in bending"
+    },
+    {
+      "id": 13,
+      "teaTypes": [2],
+      "title": "Silver Moonlight",
+      "waterTemp": "70°C - 75°C",
+      "rhythm": "Gentle as moonbeams, slow and luminous",
+      "atmosphere": "Brew by moonlight if you can",
+      "blessing": "Peace shines in darkness"
+    },
+    {
+      "id": 14,
+      "teaTypes": [4, 5],
+      "title": "Phoenix Rising",
+      "waterTemp": "95°C - 100°C",
+      "rhythm": "Bold and transformative, multiple infusions",
+      "atmosphere": "Embrace your power, rise renewed",
+      "blessing": "From challenge comes strength"
+    },
+    {
+      "id": 15,
+      "teaTypes": [6],
+      "title": "Earth's Memory",
+      "waterTemp": "100°C",
+      "rhythm": "Deep and patient, honor the age",
+      "atmosphere": "Ground yourself, connect with roots",
+      "blessing": "The past nourishes the present"
+    },
+    {
+      "id": 16,
+      "teaTypes": [1, 3],
+      "title": "Lotus Blossom",
+      "waterTemp": "80°C",
+      "rhythm": "Unfold gradually, layer by layer",
+      "atmosphere": "Witness beauty emerging from mud",
+      "blessing": "Purity blooms in all conditions"
+    },
+    {
+      "id": 17,
+      "teaTypes": [2, 4],
+      "title": "Crane's Patience",
+      "waterTemp": "85°C",
+      "rhythm": "Stand still between pours, observe",
+      "atmosphere": "Cultivate stillness, watch without moving",
+      "blessing": "Patience is rewarded with clarity"
+    },
+    {
+      "id": 18,
+      "teaTypes": [5],
+      "title": "Dragon's Breath",
+      "waterTemp": "100°C",
+      "rhythm": "Powerful first pour, then soften",
+      "atmosphere": "Channel your inner fire wisely",
+      "blessing": "Power balanced with grace"
+    },
+    {
+      "id": 19,
+      "teaTypes": [6],
+      "title": "Elder's Counsel",
+      "waterTemp": "100°C",
+      "rhythm": "Slow and contemplative, steep long",
+      "atmosphere": "Listen to your inner wisdom",
+      "blessing": "Trust what you know deeply"
+    },
+    {
+      "id": 20,
+      "teaTypes": [1],
+      "title": "Jade Valley",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Like a valley stream, constant and clear",
+      "atmosphere": "Find your flow, move effortlessly",
+      "blessing": "Ease comes from being yourself"
+    },
+    {
+      "id": 21,
+      "teaTypes": [2, 3],
+      "title": "Cloud Walker",
+      "waterTemp": "80°C",
+      "rhythm": "Light and airy, float through steeps",
+      "atmosphere": "Release heaviness, drift freely",
+      "blessing": "Freedom comes from letting go"
+    },
+    {
+      "id": 22,
+      "teaTypes": [4],
+      "title": "Silk Road",
+      "waterTemp": "90°C - 95°C",
+      "rhythm": "Journey through many infusions",
+      "atmosphere": "Each steep reveals new landscapes",
+      "blessing": "The journey is the destination"
+    },
+    {
+      "id": 23,
+      "teaTypes": [5, 6],
+      "title": "Copper Bell",
+      "waterTemp": "100°C",
+      "rhythm": "Ring in the tea with intention",
+      "atmosphere": "Sound reverberates, feel the vibration",
+      "blessing": "Your voice matters, speak truth"
+    },
+    {
+      "id": 24,
+      "teaTypes": [1, 2],
+      "title": "Plum Blossom Snow",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Delicate contrast, hot and cool",
+      "atmosphere": "Appreciate beauty in opposition",
+      "blessing": "Contrasts create harmony"
+    },
+    {
+      "id": 25,
+      "teaTypes": [3, 4],
+      "title": "Golden Hour",
+      "waterTemp": "85°C - 90°C",
+      "rhythm": "Savor the perfect moment, neither early nor late",
+      "atmosphere": "This moment is complete",
+      "blessing": "Perfection exists now"
+    },
+    {
+      "id": 26,
+      "teaTypes": [1],
+      "title": "Willow's Song",
+      "waterTemp": "80°C - 85°C",
+      "rhythm": "Sway and bend, follow the wind",
+      "atmosphere": "Dance with circumstances",
+      "blessing": "Grace flows through flexibility"
+    },
+    {
+      "id": 27,
+      "teaTypes": [2],
+      "title": "Pearl in the Shell",
+      "waterTemp": "70°C - 75°C",
+      "rhythm": "Reveal slowly, treasure within",
+      "atmosphere": "Protected beauty emerges in time",
+      "blessing": "Your worth is intrinsic"
+    },
+    {
+      "id": 28,
+      "teaTypes": [4, 5],
+      "title": "Tiger's Stride",
+      "waterTemp": "95°C - 100°C",
+      "rhythm": "Confident and powerful, claim your space",
+      "atmosphere": "Move with purpose and presence",
+      "blessing": "Courage is your birthright"
+    },
+    {
+      "id": 29,
+      "teaTypes": [6],
+      "title": "Stone Circle",
+      "waterTemp": "100°C",
+      "rhythm": "Ancient and enduring, steep deeply",
+      "atmosphere": "You are part of something eternal",
+      "blessing": "Connection transcends time"
+    },
+    {
+      "id": 30,
+      "teaTypes": [1, 3],
+      "title": "Swallow's Return",
+      "waterTemp": "80°C",
+      "rhythm": "Swift and joyful, welcome home",
+      "atmosphere": "Return to what nourishes you",
+      "blessing": "Home is where you are whole"
+    },
+    {
+      "id": 31,
+      "teaTypes": [2, 4],
+      "title": "Frost on Pine",
+      "waterTemp": "85°C",
+      "rhythm": "Cool beauty, warm heart",
+      "atmosphere": "Balance outer calm with inner warmth",
+      "blessing": "Serenity holds strength"
+    },
+    {
+      "id": 32,
+      "teaTypes": [5],
+      "title": "Crimson Dawn",
+      "waterTemp": "100°C",
+      "rhythm": "Bold beginning, sustain the fire",
+      "atmosphere": "Greet the day with passion",
+      "blessing": "Enthusiasm ignites possibility"
+    },
+    {
+      "id": 33,
+      "teaTypes": [6],
+      "title": "Ink Stone",
+      "waterTemp": "100°C",
+      "rhythm": "Grind slowly, create depth",
+      "atmosphere": "Craft your story with care",
+      "blessing": "Your words create worlds"
+    },
+    {
+      "id": 34,
+      "teaTypes": [1],
+      "title": "Dragonfly's Dance",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Hover and dart, quick light touches",
+      "atmosphere": "Be present, then move on",
+      "blessing": "Joy comes in fleeting moments"
+    },
+    {
+      "id": 35,
+      "teaTypes": [2, 3],
+      "title": "Peony Garden",
+      "waterTemp": "80°C",
+      "rhythm": "Luxuriant and gentle, abundant pour",
+      "atmosphere": "Celebrate beauty in excess",
+      "blessing": "Abundance is your natural state"
+    },
+    {
+      "id": 36,
+      "teaTypes": [4],
+      "title": "Mountain Stream",
+      "waterTemp": "90°C - 95°C",
+      "rhythm": "Flowing and clear, constant renewal",
+      "atmosphere": "Let go of what was, welcome what is",
+      "blessing": "Freshness comes from release"
+    },
+    {
+      "id": 37,
+      "teaTypes": [5, 6],
+      "title": "Bronze Mirror",
+      "waterTemp": "100°C",
+      "rhythm": "Reflect deeply, see clearly",
+      "atmosphere": "Face yourself with compassion",
+      "blessing": "Self-knowledge is liberation"
+    },
+    {
+      "id": 38,
+      "teaTypes": [1, 2],
+      "title": "Mist Valley",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Shrouded and mysterious, reveal slowly",
+      "atmosphere": "Not everything needs explaining",
+      "blessing": "Mystery has its place"
+    },
+    {
+      "id": 39,
+      "teaTypes": [3, 4],
+      "title": "Amber Sunset",
+      "waterTemp": "85°C - 90°C",
+      "rhythm": "Warm and glowing, linger at day's end",
+      "atmosphere": "Gratitude for what was",
+      "blessing": "Each day is a gift complete"
+    },
+    {
+      "id": 40,
+      "teaTypes": [1],
+      "title": "Frost Tea",
+      "waterTemp": "80°C - 85°C",
+      "rhythm": "Crisp and awakening, sharp clarity",
+      "atmosphere": "Clear your mind, focus sharp",
+      "blessing": "Clarity cuts through confusion"
+    },
+    {
+      "id": 41,
+      "teaTypes": [2],
+      "title": "Cloud Temple",
+      "waterTemp": "70°C - 75°C",
+      "rhythm": "Elevated and serene, ascend slowly",
+      "atmosphere": "Rise above, see from height",
+      "blessing": "Perspective brings peace"
+    },
+    {
+      "id": 42,
+      "teaTypes": [4, 5],
+      "title": "Autumn Fire",
+      "waterTemp": "95°C - 100°C",
+      "rhythm": "Warm and crackling, gather near",
+      "atmosphere": "Share warmth, ward off cold",
+      "blessing": "Community sustains the soul"
+    },
+    {
+      "id": 43,
+      "teaTypes": [6],
+      "title": "Cave Echo",
+      "waterTemp": "100°C",
+      "rhythm": "Deep resonance, long reverb",
+      "atmosphere": "Sounds from the depths emerge",
+      "blessing": "Your depths hold treasures"
+    },
+    {
+      "id": 44,
+      "teaTypes": [1, 3],
+      "title": "New Leaf",
+      "waterTemp": "80°C",
+      "rhythm": "Tender and fresh, gentle handling",
+      "atmosphere": "Treat yourself with care",
+      "blessing": "Gentleness nurtures growth"
+    },
+    {
+      "id": 45,
+      "teaTypes": [2, 4],
+      "title": "Silk Cascade",
+      "waterTemp": "85°C",
+      "rhythm": "Flowing and smooth, continuous pour",
+      "atmosphere": "Grace in motion",
+      "blessing": "Elegance is effortless"
+    },
+    {
+      "id": 46,
+      "teaTypes": [5],
+      "title": "Copper Sun",
+      "waterTemp": "100°C",
+      "rhythm": "Brilliant and warming, full strength",
+      "atmosphere": "Shine brightly, hold nothing back",
+      "blessing": "Your light is needed"
+    },
+    {
+      "id": 47,
+      "teaTypes": [6],
+      "title": "Stone Poem",
+      "waterTemp": "100°C",
+      "rhythm": "Carved by time, read slowly",
+      "atmosphere": "Patience reveals meaning",
+      "blessing": "Meaning deepens with attention"
+    },
+    {
+      "id": 48,
+      "teaTypes": [1],
+      "title": "Spring Well",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Clear and pure, simple truth",
+      "atmosphere": "Return to source",
+      "blessing": "Simplicity is profound"
+    },
+    {
+      "id": 49,
+      "teaTypes": [2, 3],
+      "title": "Orchid Path",
+      "waterTemp": "80°C",
+      "rhythm": "Refined and subtle, walk gently",
+      "atmosphere": "Notice what others miss",
+      "blessing": "Subtlety is a superpower"
+    },
+    {
+      "id": 50,
+      "teaTypes": [4],
+      "title": "Wind Chime",
+      "waterTemp": "90°C - 95°C",
+      "rhythm": "Let the breeze decide, be receptive",
+      "atmosphere": "Surrender to the moment",
+      "blessing": "Trust the flow"
+    },
+    {
+      "id": 51,
+      "teaTypes": [5, 6],
+      "title": "Iron Kettle",
+      "waterTemp": "100°C",
+      "rhythm": "Strong and reliable, steady heat",
+      "atmosphere": "You are the vessel, hold space",
+      "blessing": "Strength comes from holding"
+    },
+    {
+      "id": 52,
+      "teaTypes": [1, 2],
+      "title": "Cherry Blossom",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Brief and beautiful, savor the fleeting",
+      "atmosphere": "Impermanence is beauty",
+      "blessing": "Treasure the temporary"
+    },
+    {
+      "id": 53,
+      "teaTypes": [3, 4],
+      "title": "Honey Moon",
+      "waterTemp": "85°C - 90°C",
+      "rhythm": "Sweet and mellow, linger lovingly",
+      "atmosphere": "Sweetness without clinging",
+      "blessing": "Love flows freely"
+    },
+    {
+      "id": 54,
+      "teaTypes": [1],
+      "title": "Morning Star",
+      "waterTemp": "80°C - 85°C",
+      "rhythm": "First light, gentle awakening",
+      "atmosphere": "Dawn brings hope",
+      "blessing": "Each morning is new"
+    },
+    {
+      "id": 55,
+      "teaTypes": [2],
+      "title": "Silent Snow",
+      "waterTemp": "70°C - 75°C",
+      "rhythm": "Soft and accumulating, layer gently",
+      "atmosphere": "Silence speaks volumes",
+      "blessing": "Quiet is powerful"
+    },
+    {
+      "id": 56,
+      "teaTypes": [4, 5],
+      "title": "Scarlet Leaf",
+      "waterTemp": "95°C - 100°C",
+      "rhythm": "Brilliant transformation, celebrate change",
+      "atmosphere": "Change is beautiful",
+      "blessing": "Transformation is natural"
+    },
+    {
+      "id": 57,
+      "teaTypes": [6],
+      "title": "Ancient Root",
+      "waterTemp": "100°C",
+      "rhythm": "Deep and grounding, long steep",
+      "atmosphere": "Roots give wings",
+      "blessing": "Know where you come from"
+    },
+    {
+      "id": 58,
+      "teaTypes": [1, 3],
+      "title": "Grass Whisper",
+      "waterTemp": "80°C",
+      "rhythm": "Low and gentle, earth's voice",
+      "atmosphere": "Listen to the small things",
+      "blessing": "Small voices matter"
+    },
+    {
+      "id": 59,
+      "teaTypes": [2, 4],
+      "title": "Moonlit Lake",
+      "waterTemp": "85°C",
+      "rhythm": "Still surface, depth below",
+      "atmosphere": "What's hidden is holy",
+      "blessing": "Depth doesn't need display"
+    },
+    {
+      "id": 60,
+      "teaTypes": [5],
+      "title": "Ruby Fire",
+      "waterTemp": "100°C",
+      "rhythm": "Passionate and bright, full power",
+      "atmosphere": "Burn brightly, live fully",
+      "blessing": "Passion is sacred"
+    },
+    {
+      "id": 61,
+      "teaTypes": [6],
+      "title": "Earth Drum",
+      "waterTemp": "100°C",
+      "rhythm": "Heartbeat of the land, steady pulse",
+      "atmosphere": "You belong to the earth",
+      "blessing": "You are held"
+    },
+    {
+      "id": 62,
+      "teaTypes": [1],
+      "title": "Dew Drop",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Tiny and perfect, brief magic",
+      "atmosphere": "Small moments matter most",
+      "blessing": "Micro-joys accumulate"
+    },
+    {
+      "id": 63,
+      "teaTypes": [2, 3],
+      "title": "Ivory Gate",
+      "waterTemp": "80°C",
+      "rhythm": "Threshold crossing, enter gently",
+      "atmosphere": "You stand at a doorway",
+      "blessing": "Step through with trust"
+    },
+    {
+      "id": 64,
+      "teaTypes": [4],
+      "title": "Wind Dragon",
+      "waterTemp": "90°C - 95°C",
+      "rhythm": "Spiraling and powerful, ride the current",
+      "atmosphere": "Go with the wind, not against",
+      "blessing": "Cooperation, not control"
+    },
+    {
+      "id": 65,
+      "teaTypes": [5, 6],
+      "title": "Cedar Grove",
+      "waterTemp": "100°C",
+      "rhythm": "Ancient and fragrant, breathe deeply",
+      "atmosphere": "Find sanctuary in nature",
+      "blessing": "Nature heals all"
+    },
+    {
+      "id": 66,
+      "teaTypes": [1, 2],
+      "title": "Crystal Spring",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Pure and clear, no artifice",
+      "atmosphere": "Truth needs no adornment",
+      "blessing": "Your truth is enough"
+    },
+    {
+      "id": 67,
+      "teaTypes": [3, 4],
+      "title": "Saffron Robe",
+      "waterTemp": "85°C - 90°C",
+      "rhythm": "Precious and rare, honor fully",
+      "atmosphere": "You are precious",
+      "blessing": "Value yourself"
+    },
+    {
+      "id": 68,
+      "teaTypes": [1],
+      "title": "Mint Wind",
+      "waterTemp": "80°C - 85°C",
+      "rhythm": "Fresh and awakening, sharp clarity",
+      "atmosphere": "Refresh your perspective",
+      "blessing": "Renewal is always possible"
+    },
+    {
+      "id": 69,
+      "teaTypes": [2],
+      "title": "Pearl Mist",
+      "waterTemp": "70°C - 75°C",
+      "rhythm": "Luminous and soft, glowing gently",
+      "atmosphere": "Your glow comes from within",
+      "blessing": "Inner light guides you"
+    },
+    {
+      "id": 70,
+      "teaTypes": [4, 5],
+      "title": "Phoenix Wing",
+      "waterTemp": "95°C - 100°C",
+      "rhythm": "Soaring and free, spread wide",
+      "atmosphere": "Claim your sky",
+      "blessing": "Flight is your birthright"
+    },
+    {
+      "id": 71,
+      "teaTypes": [6],
+      "title": "Obsidian Mirror",
+      "waterTemp": "100°C",
+      "rhythm": "Dark truth, see clearly",
+      "atmosphere": "Face the shadow with courage",
+      "blessing": "Shadow work is sacred"
+    },
+    {
+      "id": 72,
+      "teaTypes": [1, 3],
+      "title": "Fern Spiral",
+      "waterTemp": "80°C",
+      "rhythm": "Unfolding pattern, trust the design",
+      "atmosphere": "Your life has a pattern",
+      "blessing": "Trust the unfoldment"
+    },
+    {
+      "id": 73,
+      "teaTypes": [2, 4],
+      "title": "Ice Flower",
+      "waterTemp": "85°C",
+      "rhythm": "Delicate and precise, honor detail",
+      "atmosphere": "Beauty in structure",
+      "blessing": "Order and chaos both serve"
+    },
+    {
+      "id": 74,
+      "teaTypes": [5],
+      "title": "Garnet Heart",
+      "waterTemp": "100°C",
+      "rhythm": "Deep red, full feeling",
+      "atmosphere": "Feel everything, apologize for nothing",
+      "blessing": "Your feelings are valid"
+    },
+    {
+      "id": 75,
+      "teaTypes": [6],
+      "title": "Coal Diamond",
+      "waterTemp": "100°C",
+      "rhythm": "Pressure creates jewels, steep long",
+      "atmosphere": "Your challenges polish you",
+      "blessing": "Difficulty creates brilliance"
+    },
+    {
+      "id": 76,
+      "teaTypes": [1],
+      "title": "Lily Pond",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Floating and rooted, both at once",
+      "atmosphere": "Be in the world, not of it",
+      "blessing": "Balance is dynamic"
+    },
+    {
+      "id": 77,
+      "teaTypes": [2, 3],
+      "title": "Butter Lamp",
+      "waterTemp": "80°C",
+      "rhythm": "Steady flame, constant prayer",
+      "atmosphere": "Your attention is sacred",
+      "blessing": "Where attention goes, life flows"
+    },
+    {
+      "id": 78,
+      "teaTypes": [4],
+      "title": "Jade Bridge",
+      "waterTemp": "90°C - 95°C",
+      "rhythm": "Connect shores, span the divide",
+      "atmosphere": "You are a bridge builder",
+      "blessing": "Connection is healing"
+    },
+    {
+      "id": 79,
+      "teaTypes": [5, 6],
+      "title": "Hearth Stone",
+      "waterTemp": "100°C",
+      "rhythm": "Center of home, gather round",
+      "atmosphere": "You create home wherever you are",
+      "blessing": "You are the center"
+    },
+    {
+      "id": 80,
+      "teaTypes": [1, 2],
+      "title": "Dawn Chorus",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Joyful noise, welcome the light",
+      "atmosphere": "Sing your song",
+      "blessing": "Your voice is unique"
+    },
+    {
+      "id": 81,
+      "teaTypes": [3, 4],
+      "title": "Apricot Grove",
+      "waterTemp": "85°C - 90°C",
+      "rhythm": "Sweet and productive, share bounty",
+      "atmosphere": "Share what you have",
+      "blessing": "Generosity multiplies"
+    },
+    {
+      "id": 82,
+      "teaTypes": [1],
+      "title": "Rain Forest",
+      "waterTemp": "80°C - 85°C",
+      "rhythm": "Abundant and alive, teeming growth",
+      "atmosphere": "Life force is strong",
+      "blessing": "Vitality flows through you"
+    },
+    {
+      "id": 83,
+      "teaTypes": [2],
+      "title": "Quartz Crystal",
+      "waterTemp": "70°C - 75°C",
+      "rhythm": "Clear and amplifying, focus intention",
+      "atmosphere": "Your intentions matter",
+      "blessing": "Think, and it begins"
+    },
+    {
+      "id": 84,
+      "teaTypes": [4, 5],
+      "title": "Storm Break",
+      "waterTemp": "95°C - 100°C",
+      "rhythm": "After intensity, peace arrives",
+      "atmosphere": "The storm has passed",
+      "blessing": "Calm after chaos"
+    },
+    {
+      "id": 85,
+      "teaTypes": [6],
+      "title": "Fossil Memory",
+      "waterTemp": "100°C",
+      "rhythm": "Imprinted in time, remember",
+      "atmosphere": "You carry ancient memory",
+      "blessing": "Ancestors walk with you"
+    },
+    {
+      "id": 86,
+      "teaTypes": [1, 3],
+      "title": "Clover Field",
+      "waterTemp": "80°C",
+      "rhythm": "Simple and lucky, light steps",
+      "atmosphere": "Luck favors the joyful",
+      "blessing": "Fortune finds you"
+    },
+    {
+      "id": 87,
+      "teaTypes": [2, 4],
+      "title": "Opal Shimmer",
+      "waterTemp": "85°C",
+      "rhythm": "Many colors, one stone",
+      "atmosphere": "You contain multitudes",
+      "blessing": "Complexity is beauty"
+    },
+    {
+      "id": 88,
+      "teaTypes": [5],
+      "title": "Sunset Fire",
+      "waterTemp": "100°C",
+      "rhythm": "Blazing finale, hold nothing back",
+      "atmosphere": "Give your all",
+      "blessing": "Completeness is possible"
+    },
+    {
+      "id": 89,
+      "teaTypes": [6],
+      "title": "Cave Spring",
+      "waterTemp": "100°C",
+      "rhythm": "Hidden source, deep origin",
+      "atmosphere": "Your power comes from within",
+      "blessing": "You are the source"
+    },
+    {
+      "id": 90,
+      "teaTypes": [1],
+      "title": "Feather Light",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Barely there, softest touch",
+      "atmosphere": "Gentleness is strength",
+      "blessing": "Soft overcomes hard"
+    },
+    {
+      "id": 91,
+      "teaTypes": [2, 3],
+      "title": "Honey Comb",
+      "waterTemp": "80°C",
+      "rhythm": "Perfect geometry, nature's math",
+      "atmosphere": "Trust the pattern",
+      "blessing": "Structure supports freedom"
+    },
+    {
+      "id": 92,
+      "teaTypes": [4],
+      "title": "River Bend",
+      "waterTemp": "90°C - 95°C",
+      "rhythm": "Flexible path, find the way",
+      "atmosphere": "The way reveals itself",
+      "blessing": "Trust the process"
+    },
+    {
+      "id": 93,
+      "teaTypes": [5, 6],
+      "title": "Winter Root",
+      "waterTemp": "100°C",
+      "rhythm": "Underground strength, hidden power",
+      "atmosphere": "Rest is productive",
+      "blessing": "Dormancy precedes bloom"
+    },
+    {
+      "id": 94,
+      "teaTypes": [1, 2],
+      "title": "Sky Mirror",
+      "waterTemp": "75°C - 80°C",
+      "rhythm": "Reflect heaven, be still",
+      "atmosphere": "You reflect the divine",
+      "blessing": "You are a channel"
+    },
+    {
+      "id": 95,
+      "teaTypes": [3, 4],
+      "title": "Topaz Light",
+      "waterTemp": "85°C - 90°C",
+      "rhythm": "Golden and warm, radiate joy",
+      "atmosphere": "Happiness is contagious",
+      "blessing": "Your joy uplifts others"
+    },
+    {
+      "id": 96,
+      "teaTypes": [1],
+      "title": "Moss Garden",
+      "waterTemp": "80°C - 85°C",
+      "rhythm": "Slow growth, patient care",
+      "atmosphere": "Small daily actions build beauty",
+      "blessing": "Consistency creates miracles"
+    },
+    {
+      "id": 97,
+      "teaTypes": [2],
+      "title": "Star Path",
+      "waterTemp": "70°C - 75°C",
+      "rhythm": "Follow your North Star, trust guidance",
+      "atmosphere": "You are guided",
+      "blessing": "The universe conspires for you"
+    },
+    {
+      "id": 98,
+      "teaTypes": [4, 5],
+      "title": "Copper Canyon",
+      "waterTemp": "95°C - 100°C",
+      "rhythm": "Carved by time, reveal layers",
+      "atmosphere": "Your story has depth",
+      "blessing": "Every layer matters"
+    },
+    {
+      "id": 99,
+      "teaTypes": [6],
+      "title": "Iron Will",
+      "waterTemp": "100°C",
+      "rhythm": "Unbreakable core, forge forward",
+      "atmosphere": "You are stronger than you know",
+      "blessing": "Your will shapes reality"
+    }
+  ]
+}
+
+
