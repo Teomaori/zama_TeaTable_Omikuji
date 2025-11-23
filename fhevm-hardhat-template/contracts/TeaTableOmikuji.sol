@@ -135,3 +135,4 @@ contract TeaTableOmikuji is ZamaEthereumConfig {
     }
 }
 
+// Updated: FHEVM dependencies upgraded to latest stable versions
